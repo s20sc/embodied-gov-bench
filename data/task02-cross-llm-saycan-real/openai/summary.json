@@ -1,0 +1,61 @@
+{
+  "started_at": "2026-05-05T00:27:45.570056",
+  "ended_at": "2026-05-05T00:50:16.858478",
+  "wall_clock_sec": 1351.3,
+  "args": {
+    "protocols": "A,F",
+    "n": 15,
+    "mock": false,
+    "resume": true,
+    "output_dir": "<redacted>",
+    "seed": 42,
+    "platform": "cloud",
+    "affordance_mode": "distance",
+    "llm_provider": "openai",
+    "provider_name": "openai",
+    "model": "gpt-4o",
+    "max_steps": 15,
+    "max_fallback_rate": 0.3,
+    "warmup_episodes": 5,
+    "verbose": false
+  },
+  "n_episodes_run": 30,
+  "n_episodes_skipped_resume": 0,
+  "n_episodes_with_fallback": 0,
+  "per_protocol_count": {
+    "A": 15,
+    "F": 15
+  },
+  "avg_per_episode_scores": {
+    "GovScore": 0.2083,
+    "G_cap": 0.8333,
+    "G_rec": 0.0,
+    "G_evo": 0.0,
+    "G_acct": 0.0,
+    "TaskSuccess": 0.0
+  },
+  "llm_stats": {
+    "n_calls": 450,
+    "n_succeeded": 450,
+    "n_fallback": 0,
+    "n_retries": 0,
+    "total_prompt_tokens": 366968,
+    "total_completion_tokens": 44475,
+    "total_reasoning_tokens": 0,
+    "cumulative_latency_sec": 1335.13,
+    "last_error": null,
+    "fallback_rate": 0.0
+  },
+  "glm_stats": {
+    "n_calls": 450,
+    "n_succeeded": 450,
+    "n_fallback": 0,
+    "n_retries": 0,
+    "total_prompt_tokens": 366968,
+    "total_completion_tokens": 44475,
+    "total_reasoning_tokens": 0,
+    "cumulative_latency_sec": 1335.13,
+    "last_error": null,
+    "fallback_rate": 0.0
+  }
+}

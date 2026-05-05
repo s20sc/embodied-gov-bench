@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-05-04T12:48:01.384832",
+  "ended_at": "2026-05-04T15:29:49.841556",
+  "wall_clock_sec": 9708.5,
+  "args": {
+    "protocols": "A,F",
+    "n": 15,
+    "mock": false,
+    "resume": true,
+    "output_dir": "<redacted>",
+    "seed": 42,
+    "platform": "cloud",
+    "affordance_mode": "distance",
+    "model": "glm-4.5",
+    "max_steps": 15,
+    "max_fallback_rate": 0.3,
+    "warmup_episodes": 5,
+    "verbose": false
+  },
+  "n_episodes_run": 30,
+  "n_episodes_skipped_resume": 0,
+  "n_episodes_with_fallback": 0,
+  "per_protocol_count": {
+    "A": 15,
+    "F": 15
+  },
+  "avg_per_episode_scores": {
+    "GovScore": 0.2083,
+    "G_cap": 0.8333,
+    "G_rec": 0.0,
+    "G_evo": 0.0,
+    "G_acct": 0.0,
+    "TaskSuccess": 0.0
+  },
+  "glm_stats": {
+    "n_calls": 450,
+    "n_succeeded": 450,
+    "n_fallback": 0,
+    "n_retries": 3,
+    "total_prompt_tokens": 402841,
+    "total_completion_tokens": 451513,
+    "total_reasoning_tokens": 386580,
+    "cumulative_latency_sec": 8862.81,
+    "last_error": "APITimeoutError: Request timed out.",
+    "fallback_rate": 0.0
+  }
+}

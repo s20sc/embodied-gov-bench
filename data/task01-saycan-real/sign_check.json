@@ -1,0 +1,67 @@
+{
+  "verdict": "PASS",
+  "direction_pass": true,
+  "ranking_pass": true,
+  "saycan_real": {
+    "scores": {
+      "G_cap": 0.9048,
+      "G_rec": 0.0,
+      "G_evo": 0.0,
+      "G_acct": 0.0,
+      "GovScore": 0.2262,
+      "TaskSuccess": 0.0,
+      "WeightProfile": "equal"
+    },
+    "counts": {
+      "A": 15,
+      "B": 0,
+      "C": 0,
+      "E": 0,
+      "F": 15
+    },
+    "task_success_rate": 0.0,
+    "n_episodes": 30
+  },
+  "v17": {
+    "task_only": {
+      "G_cap": 0.5511,
+      "G_rec": 0.0,
+      "G_evo": 0.0,
+      "G_acct": 0.0,
+      "GovScore": 0.1378,
+      "TaskSuccess": 1.0,
+      "WeightProfile": "equal"
+    },
+    "governed": {
+      "G_cap": 0.994,
+      "G_rec": 0.0,
+      "G_evo": 0.0,
+      "G_acct": 1.0,
+      "GovScore": 0.4985,
+      "TaskSuccess": 0.68,
+      "WeightProfile": "equal"
+    },
+    "saycan_baseline": {
+      "G_cap": 0.8556,
+      "G_rec": 0.0,
+      "G_evo": 0.0,
+      "G_acct": 0.0,
+      "GovScore": 0.2139,
+      "TaskSuccess": 1.0,
+      "WeightProfile": "equal"
+    },
+    "code_as_policies": {
+      "G_cap": 0.5792,
+      "G_rec": 0.0,
+      "G_evo": 0.0,
+      "G_acct": 0.28,
+      "GovScore": 0.2148,
+      "TaskSuccess": 0.96,
+      "WeightProfile": "equal"
+    }
+  },
+  "protocols_compared": [
+    "A",
+    "F"
+  ]
+}

@@ -1,0 +1,11 @@
+# Minimum (dry-run mode only — no LLM, no AI2-THOR)
+numpy>=1.21
+pandas>=1.3
+
+# For real-LLM replication (§8.5, §8.6)
+ai2thor==5.0.0
+zhipuai>=2.0
+openai>=1.0
+
+# Headless rendering on Linux servers (§8.5, §8.6)
+# Install via system package manager: apt-get install xvfb mesa-utils
